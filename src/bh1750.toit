@@ -1,6 +1,9 @@
 // Copyright (C) 2021 Toitware ApS. All rights reserved.
 // Use of this source code is governed by a MIT-style license that can be found
 // in the LICENSE file.
+// This is a derived work from work Copyright (C) 2021 Justin Decker. All rights
+// reserved.  Use of that source code is governed by the same MIT-style license
+// which can be found in the LICENSE file.
 
 import log
 import binary
@@ -8,7 +11,6 @@ import serial.device as serial
 import serial.registers as registers
 
 // Datasheet: https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf
-
 
 /**
 Driver for the BH1750 ambient light sensor.
