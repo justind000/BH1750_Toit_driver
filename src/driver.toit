@@ -39,6 +39,6 @@ class Driver:
 
     data := dev_.read 2
     level := data[0]
-    level << 8
+    level <<= 8
     level |= data[1]
     return level / 1.2
